@@ -1,0 +1,10 @@
+numpy
+sounddevice
+soundfile
+pynput
+faster-whisper
+transformers
+torch
+gradio
+speechbrain
+torchaudio
